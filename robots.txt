@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://ayda-durubal.github.io/Ayda-Durubal-portfolio/sitemap.xml
