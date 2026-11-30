@@ -1,0 +1,154 @@
+cv:
+  name: Ayda Durubal
+  label: MD/PhD student in medicine and neuroscience
+  location: Paris, France
+  image: ""
+  summary: Medical student in the MD/PhD program at Université Paris Cité, with a Master's in Neurosciences at ENS-PSL and research experience on remyelination at the Paris Brain Institute (ICM).
+
+  social_networks:
+    - network: GitHub
+      username: ayda-durubal
+
+  sections:
+    Education:
+      - institution: Université Paris Cité
+        location: Paris, France
+        area: Medicine, double MD/PhD track
+        studyType: DFGSM3
+        start_date: 2025
+        end_date: present
+        highlights:
+          - Admitted to the selective MD/PhD double program for research.
+          - Distinction "Très bien" in DFGSM2.
+
+      - institution: École Normale Supérieure – PSL
+        location: Paris, France
+        area: Neurosciences
+        studyType: Master 1
+        start_date: 2026
+        end_date: 2026
+        highlights:
+          - Synaptic transmission and integrative neurophysiology.
+
+      - institution: Université Paris Cité
+        location: Paris, France
+        area: PASS (health access program), Health major, Psychological Sciences minor
+        studyType: First year of health studies
+        start_date: 2024
+        end_date: 2025
+        highlights:
+          - Chose the Psychological Sciences minor out of passion for neuroscience.
+
+      - institution: Lycée Louis-le-Grand
+        location: Paris, France
+        area: Life and Earth Sciences, Physics-Chemistry, (Mathematics)
+        studyType: French Baccalauréat (general track)
+        start_date: 2021
+        end_date: 2024
+        highlights:
+          - Mention "Très bien" with the congratulations of the jury.
+          - Took part in scientific projects, Model UN and the Concours Général.
+
+    Experience:
+      - company: Paris Brain Institute (ICM), Stankoff team
+        position: Master 1 research intern
+        location: Paris, France
+        start_date: 2026
+        end_date: 2026
+        summary: 12-week laboratory internship on the role of KLK6 in the regulation of remyelination.
+        highlights:
+          - "Techniques: immunohistochemistry, immunocytochemistry, RNAscope, cell culture and histological sections."
+          - Deepened knowledge of neuroscience, especially multiple sclerosis and myelin.
+
+      - company: Paris Brain Institute (ICM), Karalis team
+        position: Observation intern
+        location: Paris, France
+        start_date: 2024
+        end_date: 2024
+        summary: One-week immersion in a neuroscience research environment.
+        highlights:
+          - Discovered how medical practice, neuroscience and basic research interact.
+
+      - company: Hacettepe University Hospital, Neurosurgery Department
+        position: Observation intern
+        location: Ankara, Turkey
+        start_date: 2022
+        end_date: 2022
+        summary: Two weeks observing medical practice, a first contact with the clinical setting and the hospital.
+
+    Awards:
+      - title: International Brain Bee, representing France
+        authors:
+          - Ayda Durubal
+        date: 2024
+        awarder: Paris Brain Institute (ICM)
+        summary: First place in France at the national competition. Independent preparation in neuroanatomy and cognitive neuroscience.
+
+      - title: National Brain Bee, second place
+        authors:
+          - Ayda Durubal
+        date: 2023
+        awarder: Paris Brain Institute (ICM)
+
+    Volunteer:
+      - company: Virtual International Brain Bee
+        position: Organiser
+        location: Online
+        start_date: 2026
+        end_date: 2026
+
+      - company: Bureau des Langues, Université Paris Cité
+        position: Vice-president
+        location: Paris, France
+        start_date: 2026
+        end_date: present
+
+      - company: National Brain Bee, Paris Brain Institute
+        position: Organiser
+        location: Paris, France
+        start_date: 2025
+        end_date: 2025
+        highlights:
+          - Helped prepare the competition questions.
+          - Graded participants' papers and handled logistics.
+
+      - company: Peer mentoring and sponsorship
+        position: Volunteer mentor
+        location: Paris, France
+        start_date: 2025
+        end_date: 2025
+        highlights:
+          - Sponsored three first-year health students (PASS).
+          - Mentored Lycée Louis-le-Grand students on the Brain Bee and on entering medical school.
+          - Participant in the Global Talent Mentoring programme.
+
+      - company: UNICEF Turkey, UNICEF Lebanon and UNAIDS
+        position: Contributor to educational content
+        start_date: 2019
+        end_date: 2021
+        summary: Created educational content to train teachers and health professionals who support children and adults with disabilities, illness or vulnerability.
+
+    Languages:
+      - name: French
+        summary: Native
+      - name: Turkish
+        summary: Native
+      - name: English
+        summary: Bilingual (C2)
+      - name: Spanish
+        summary: B2
+      - name: Italian
+        summary: A2
+      - name: German
+        summary: A2
+
+    Interests:
+      - name: Dance
+        icon: fa-solid fa-music
+        keywords: "Ballroom dancing, rock"
+      - name: Music
+        icon: fa-solid fa-music
+        keywords: "Piano at the conservatoire since 2012"
+      - name: Sport
+        icon: fa-solid fa-person-swimming
+        keywords: "Competitive swimming at Neptune Club de France, scuba diving (CMAS certified)"
